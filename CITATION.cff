@@ -1,0 +1,20 @@
+# Copyright (c) 2026 Regő Botond Ronyecz (CrashiZ)
+# SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
+# Licensed under the Polyform Noncommercial License 1.0.0. See LICENSE.
+
+cff-version: 1.2.0
+message: "If you use this code, cite it as below."
+title: "Quantum-Anchored Covert Channel Protocol (QACCP)"
+abstract: "A basic XOR-based steganographic encode and decode implementation."
+repository-code: "https://github.com/CrashizVok/Quantum-Anchored-Covert-Channel-Protocol"
+authors:
+  - family-names: Ronyecz
+    given-names: Regő Botond
+    alias: CrashiZ
+version: "0.1"
+date-released: 2026-12-07
+license: PolyForm-Noncommercial-1.0.0
+keywords:
+  - steganography
+  - covert channel
+  - XOR

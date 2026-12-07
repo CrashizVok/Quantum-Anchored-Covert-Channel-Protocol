@@ -1,0 +1,7 @@
+# Copyright (c) 2026 Regő Botond Ronyecz (CrashiZ)
+# SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
+# Licensed under the Polyform Noncommercial License 1.0.0. See LICENSE.
+
+__pycache__/
+*.pyc
+.mypy_cache/
